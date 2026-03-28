@@ -1,0 +1,14 @@
+# Core Dashboard & UI
+streamlit>=1.32.0
+plotly>=5.18.0
+
+# AI & Logic Layer
+anthropic>=0.20.0
+python-dotenv>=1.0.1
+
+# Data & Math Engine
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Data Acquisition (for streamer.py)
+websockets>=12.0
