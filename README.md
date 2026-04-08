@@ -1,11 +1,11 @@
-# 🛡️ LOB Fragility Monitor
+# LOB Fragility Monitor
 ### *Real-Time Monitoring of Brittle Liquidity Regimes in BTC/USDT*
 
 **LOB Fragility Monitor** is a real-time monitoring tool designed to identify brittle liquidity states in the BTC/USDT order book. Rather than forecasting price direction, the system quantifies the relationship between aggressive flow, price displacement, and liquidity resilience to identify periods where the book is prone to non-linear slippage.
 
 ---
 
-## 🏗️ Conceptual Framework: Stress & Strain
+## Conceptual Framework: Stress & Strain
 The system uses an engineering-inspired analogy to model order book behavior:
 
 
@@ -16,7 +16,7 @@ By jointly monitoring flow pressure, price impact, depletion, and recovery behav
 
 ---
 
-## 📊 The 4 Pillars of the Fragility Engine
+## The 4 Pillars of the Fragility Engine
 The system computes a **Composite Fragility Index (CFI)** by aggregating four core microstructure metrics:
 
 1. **Flow Pressure ($F_t$):** normalized aggressive taker volume relative to 0.1% corridor liquidity.
@@ -40,7 +40,7 @@ The system includes a subordinated **LLM-based Inspector (Claude Sonnet)** that 
 
 ---
 
-## 🚀 Technical Architecture & Setup
+## Technical Architecture & Setup
 
 ### Architecture
 - **Core Engine:** single-pass quantitative processor using rolling `deque` buffers
@@ -68,7 +68,7 @@ Select a recorded event from `/data/raw/` and click **Start** to begin determini
 
 ---
 
-## 🔮 Future Development
+## Future Development
 - **Multi-exchange monitoring:** identify fragility contagion between Binance and related spot/perpetual venues
 - **Adaptive thresholding:** tune EMA and regime thresholds across volatility environments
 - **Expanded resilience metrics:** incorporate cancellation intensity and ghost-liquidity behavior into the depletion pillar
